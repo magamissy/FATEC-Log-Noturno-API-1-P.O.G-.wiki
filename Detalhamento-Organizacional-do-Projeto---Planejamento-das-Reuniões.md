@@ -2,7 +2,7 @@
 > | Sala: Laboratório 407, quarto andar.
 
 
-# Segunda-feira: 1 Aula de API (terceira aula). 
+# Meeting | Segunda-feira: 1 Aula de API (terceira aula). 
 
 **Sugestão de Tarefas:**
 
@@ -24,7 +24,7 @@
 
  
 
-# Quarta-feira: 3 Aulas de API (3°, 4°, 5° aula). 
+# Development | Quarta-feira: 3 Aulas de API (3°, 4°, 5° aula). 
 
 **Sugestão de Tarefas:**
 
