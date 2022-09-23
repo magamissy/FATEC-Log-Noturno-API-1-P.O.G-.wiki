@@ -1,4 +1,4 @@
-# Bem vindo ao coração do projeto!
+### Bem vindo ao coração do projeto!
 
 **Aqui você irá encontrar:**
 * Registros textuais do projeto durante o decorrer das reuniões;
