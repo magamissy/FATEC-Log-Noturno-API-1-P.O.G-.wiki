@@ -28,6 +28,7 @@ _Este documento contém o a estrutura da pesquisa e o detalhamento das teorias e
 
 * Referências
 
-**Arquivo disponível em:** https://fatecspgov.sharepoint.com/:w:/r/sites/Grupo4APInoitepetroleoegs/_layouts/15/Doc.aspx?sourcedoc=%7B95B9F298-26C5-4FCA-AF40-C2D6E670E88E%7D&file=15.09%20-%20CADEIA%20PRODUTIVA%20PETR%C3%93LEO%2C%20%C3%93LEO%20E%20G%C3%81S%20NA%20RM%20VALE%20-%20KERON.docx&action=default&mobileredirect=true
+
+# [Documentação da API - Sprint 1.pdf](https://github.com/magamissy/FATEC-Log-Noturno-API-1-P.O.G-/files/9975718/Documentacao.da.API.-.Sprint.1.pdf)
 
 **_Observação - DOCUMENTO EM PROCESSO DE DESENVOLVIMENTO_**
